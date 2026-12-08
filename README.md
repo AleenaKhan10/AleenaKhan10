@@ -21,6 +21,64 @@
 
 ---
 
+### 🚀 By the numbers
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n_Workflows_in_Production-50%2B-EA4B71?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Manual_Work_Reduced-80%25%2B-2E6DB4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Annual_Savings_Delivered-%24288K-3FCF8E?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CRM%2FERP_Integrations-10%2B-FF7A59?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Daily_Operations_Automated-100K%2B-6D00CC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Upwork_Rating-5%E2%98%85-14A800?style=for-the-badge" />
+</p>
+
+---
+
+### 🧠 How I work
+
+> **Automation should be boring.** If a workflow needs a human to babysit it, it isn't done yet.
+
+- 🔁 **Built to fail safely:** every workflow ships with retries, dead-letter queues, and alerts, so nothing breaks silently
+- 📈 **Measured, not guessed:** I track time saved and errors caught, not just "it works"
+- 🧩 **Glue engineer:** happiest connecting CRMs, telephony, AI, and storage into one system that just runs
+- 🗄️ **Down to the metal:** comfortable going from a React dashboard all the way down to a misbehaving Ceph OSD
+
+---
+
+### 🗄️ Ceph & Distributed Storage
+
+I've worked with Ceph across production environments, from standing up clusters to figuring out why one is unhealthy at 2 AM.
+
+| Area | What I do |
+|---|---|
+| 🏗️ **Deployment & config** | Cluster deployment and configuration, integrating distributed-storage services into existing infrastructure |
+| 🧩 **Core daemons** | Hands-on with **MON**, **OSD**, **MGR**, and **MDS** services |
+| 💾 **Storage interfaces** | **RADOS** object store, **RBD** block devices, **CephFS** file system, **RGW** S3-compatible gateway |
+| 🩺 **Health & troubleshooting** | Investigating cluster health, OSD failures, and storage-cluster behavior across services |
+| 🔄 **Data durability** | Tracking replication and recovery, making sure data stays consistent when things fail |
+| ⚡ **Performance** | Investigating storage performance bottlenecks and cluster-level slowdowns |
+| 🐍 **Python development** | Implementing Ceph-related changes in Python and automating routine operational tasks |
+| 📡 **Monitoring** | Storage monitoring and alerting so problems surface before users notice |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/RADOS-EF5C55?style=flat-square" />
+  <img src="https://img.shields.io/badge/RBD-EF5C55?style=flat-square" />
+  <img src="https://img.shields.io/badge/CephFS-EF5C55?style=flat-square" />
+  <img src="https://img.shields.io/badge/RGW-EF5C55?style=flat-square" />
+  <img src="https://img.shields.io/badge/MON-1F3A5F?style=flat-square" />
+  <img src="https://img.shields.io/badge/OSD-1F3A5F?style=flat-square" />
+  <img src="https://img.shields.io/badge/MGR-1F3A5F?style=flat-square" />
+  <img src="https://img.shields.io/badge/MDS-1F3A5F?style=flat-square" />
+</p>
+
+---
+
+### 💬 Ask me about
+
+`n8n at scale` · `Ceph troubleshooting` · `Voice AI agents` · `RAG pipelines` · `Browser automation & anti-detection` · `CRM data enrichment` · `Migrating off Zapier/Make`
+
+---
+
 ### 🛠️ Skills & Tools
 
 **🗄️ Storage & Infrastructure**
@@ -90,6 +148,14 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AleenaKhan10&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AleenaKhan10&theme=tokyo-night&hide_border=true" alt="Activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AleenaKhan10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
 </p>
 
 ---
