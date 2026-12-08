@@ -1,113 +1,104 @@
-# Hi, I'm Aleena 👋
+<h1 align="center">Hi there 👋, I'm Aleena Khan</h1>
+<h3 align="center">Full-Stack Developer · Automation Engineer · Ceph Developer</h3>
 
-**Full-Stack Developer · Automation Engineer · Ceph Developer** — based in Lahore, Pakistan.
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2E6DB4&center=true&vCenter=true&width=600&lines=I+automate+the+boring+stuff+at+scale+%E2%9A%99%EF%B8%8F;Ceph+%26+distributed+storage+%F0%9F%97%84%EF%B8%8F;n8n+workflows+that+run+24%2F7+%F0%9F%94%81;AI+agents+wired+into+real+business+ops+%F0%9F%A4%96" alt="Typing SVG" /></a>
+</p>
 
-4+ years building production-grade applications, enterprise automations, API integrations, and AI-enabled workflows across SaaS, e-commerce, logistics, and MSP environments. I also work on Ceph distributed-storage: cluster deployment, Python-based changes, and operational troubleshooting across MON, OSD, MGR, MDS and the RADOS/RBD/CephFS/RGW stack.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AleenaKhan10&color=2E6DB4&style=flat-square&label=Profile+Views" alt="profile views" />
+</p>
 
 ---
 
-## 🔭 What I build
+### 🙋‍♀️ About me
 
-- **Ceph tooling & automation** — Python utilities for health monitoring, OSD operations, cluster troubleshooting
-- **n8n workflows at scale** — 50+ production workflows, 24/7 uptime with DLQ, retry, and alerting
-- **Browser automation** — Selenium / Playwright / Puppeteer with proxy rotation and anti-detection
-- **CRM + AI pipelines** — Attio / Zoho / HubSpot enrichment with Clay, Apollo, LangChain, OpenAI
-- **Full-stack apps** — React + TypeScript + Tailwind on the front, Python/FastAPI on the back
+- 🔭 I turn messy manual processes into reliable, self-healing automations
+- 🗄️ I work on **Ceph** clusters: deploying, debugging OSDs, and chasing replication and recovery issues with Python
+- 🤖 Currently exploring **AI agents, RAG pipelines, and voice AI** inside real workflows
+- 🌱 Always learning, currently going deeper into distributed storage internals
+- ⚡ Fun fact: I'm also studying law (LLB) on the side ⚖️
 
-## 📌 Pinned projects
+---
 
-| Repo | What it is |
-|---|---|
-| [`ceph-python-toolkit`](https://github.com/AleenaKhan10/ceph-python-toolkit) | Python CLI for Ceph cluster ops — health, OSD, RADOS, RBD |
-| [`n8n-workflow-collection`](https://github.com/AleenaKhan10/n8n-workflow-collection) | Reusable n8n workflow patterns (CRM, voice-AI, DLQ) |
-| [`browser-automation-kit`](https://github.com/AleenaKhan10/browser-automation-kit) | Selenium + Playwright starter with proxy pool & stealth |
-| [`rag-automation-agent`](https://github.com/AleenaKhan10/rag-automation-agent) | LangChain + pgvector RAG with abstention & n8n integration |
-| [`react-ops-dashboard`](https://github.com/AleenaKhan10/react-ops-dashboard) | React + Tailwind workflow monitoring dashboard template |
+### 🛠️ Skills & Tools
 
-## 💼 Experience
+**🗄️ Storage & Infrastructure**
 
-### Automation Engineer → Team Lead (Traffic Division) · **Aitomation**
-**Aug 2023 – Present** · DHA Phase 5, Lahore
+![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=for-the-badge&logo=ceph&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
-- Promoted to Team Lead managing **9 interconnected automation projects** processing 100K+ daily operations
-- Built browser automation systems with Selenium and Playwright for large-scale web interaction, form handling, and data extraction
-- Developed custom automation bots with Python and JavaScript handling complex conditional logic, proxy rotation, and anti-detection
-- Designed high-volume data processing workflows with advanced error handling and automatic recovery
-- Implemented real-time monitoring dashboards (React/Tailwind) tracking workflow health and performance metrics
-- Created Windows automation scripts (PowerShell/Batch) for cross-platform orchestration
+**💻 Languages & Frameworks**
 
-### Senior Automation Engineer & Full-Stack Developer · **AGY Logistics**
-**Jul 2024 – Aug 2026** · Remote
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-- Architected **20+ complex n8n workflows** (30–50 nodes each) for end-to-end logistics automation with conditional routing
-- Built CRM data enrichment pipelines integrating Attio, HubSpot, and custom APIs for automated lead scoring and contact updates
-- Developed custom JavaScript functions within n8n for data transformation, validation, and API response handling
-- Implemented 24/7 monitoring with Slack/email alerts, automatic retry logic, and dead-letter queue handling
-- Integrated voice AI (ElevenLabs, VAPI, RingCentral) with n8n for automated driver dispatch workflows
-- **87% reduction** in manual dispatch operations and **94% faster** response times through automation
+**⚙️ Automation**
 
-### AI/ML Engineer & Automation Solutions Developer · **Tekboox / AllSafe IT**
-**Feb 2024 – Jul 2024** · Remote
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white)
 
-- Built enterprise Rewst automation workflows for MSP operations, including user onboarding/offboarding and IT provisioning
-- Developed CRM integration pipelines connecting Zoho, ConnectWise, and IT Glue with automated data synchronization
-- Created AI-powered RAG systems (DataStax, LangChain) integrated into automation workflows for intelligent routing
-- Automated network configurations, firewall rules, and access controls through API-driven n8n workflows
-- Worked with **Ceph distributed-storage** environments: cluster deployment, configuration, and operational troubleshooting
-- Hands-on with Ceph **MON, OSD, MGR, MDS** services and **RADOS, RBD, CephFS, RGW** storage components
-- Implemented Ceph-related changes using Python; investigated cluster health, OSD issues, replication, recovery, and storage performance
-- Improved query response accuracy by **40%** and reduced IT ticket resolution time by **60%**
-- 🏆 Received **"Best Employee of the Month"** for measurable improvements in IT operations efficiency
+**🤖 AI**
 
-### Freelance n8n Developer & Automation Consultant · **Upwork**
-**2021 – May 2026** · Remote
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
 
-- Delivered **50+ production n8n workflows** across SaaS, e-commerce, and AI orchestration industries
-- Built multi-CRM enrichment systems integrating Attio, Zoho, HubSpot, Salesforce with Clay and Apollo.io
-- Developed SaaS platform automation for music artists: DSP distribution, social posting, and playlist pitching via n8n
-- Created e-commerce order-processing workflows handling **10K+ daily transactions** with error recovery
-- Migrated clients from Zapier/Make.com to n8n, achieving **40% cost reduction** and improved performance
-- Maintained 5-star rating with 30+ successful projects in workflow automation and CRM integrations
+**🗃️ Databases**
 
-### Frontend Engineer · **Lexume Soft**
-**May 2020 – 2023** · Remote
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-- Built React dashboards with real-time data visualization, YouTube OAuth integration, and role-based access
-- Contributed to software development and infrastructure-facing application work, using Python for Ceph-related changes
-- Worked with Ceph storage architecture and components, supporting deployment and integration of distributed-storage services
-- Collaborated on troubleshooting storage-cluster behavior and operational issues across Ceph services
+**🔗 CRM & Integrations**
 
-### Data Scientist & Automation Engineer · **Alphabetting**
-**Jan 2020 – Jun 2023** · Netherlands (Remote)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Zoho](https://img.shields.io/badge/Zoho-E42527?style=for-the-badge&logo=zoho&logoColor=white)
+![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
 
-- Developed automated data-collection systems with Selenium/Playwright, proxy rotation, and **95% extraction success rate**
+---
 
-## 🛠 Stack
+### 📊 GitHub Stats
 
-**Storage & infra:** Ceph (RADOS, RBD, CephFS, RGW, MON/OSD/MGR/MDS) · Linux · Docker · Nginx · AWS (EC2, S3, Lambda, RDS) · GCP · GitHub Actions
-**Automation:** n8n (expert) · Make.com · Zapier · Rewst · Power Automate
-**Full-stack:** React · TypeScript · JavaScript · Python · FastAPI · REST / GraphQL
-**AI:** LangChain · OpenAI API · Claude API · ElevenLabs · VAPI · RAG systems
-**Browser automation:** Selenium · Playwright · Puppeteer
-**CRM & data:** Attio · Zoho · HubSpot · Salesforce · Pipedrive · Monday · Airtable · Clay · Apollo.io
-**Databases:** PostgreSQL · MongoDB · Redis · MySQL · Supabase · Firebase
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AleenaKhan10&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AleenaKhan10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-## 🎯 Key project highlights
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AleenaKhan10&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-- **Enterprise CRM Enrichment Pipeline** — Multi-CRM automation (Attio + Zoho + HubSpot + Clay + Clearbit + Apollo.io). 50+ node workflow with conditional scoring, deduplication, real-time sync. **85% reduction** in manual data entry.
-- **Logistics Voice AI Orchestration** — End-to-end n8n automation connecting ElevenLabs voice AI, VAPI telephony, RingCentral with CRM updates, Slack notifications, and PostgreSQL logging. 24/7 uptime with automatic failover. **Saved $288K annually.**
-- **Music Artist SaaS Automation** — Subscription platform automating DSP distribution (TuneCore, DistroKid), social media posting, and playlist pitching via n8n.
-- **State Procurement Data Aggregator** — Modular n8n system scraping government contracts from 10 US states with PostgreSQL storage and REST API endpoints.
-- **MSP IT Operations Automation** — Rewst + n8n workflows integrating NinjaRMM, IT Glue, ConnectWise. Reduced ticket resolution by **60%**.
+---
 
-## 🎓 Education
+### 🤝 Let's connect
 
-- **Bachelor of Science in Computer Science** · Panjab University, Lahore (2018 – 2022)
-- **Bachelor of Laws (LLB)** · Bahauddin Zakariya University (BZU) · *Currently pursuing*
+<p align="center">
+  <a href="https://linkedin.com/in/aleena-khan0786"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:aleenakhanraees40@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-## 📫 Reach me
-
-- Email: aleenakhanraees40@gmail.com
-- LinkedIn: [linkedin.com/in/aleena-khan0786](https://linkedin.com/in/aleena-khan0786)
-- Location: Lahore, Pakistan
-- Languages: English (Professional), Urdu (Native), Punjabi (Native)
+<p align="center"><i>💡 Open to collaborations on automation, AI workflows, and distributed storage.</i></p>
